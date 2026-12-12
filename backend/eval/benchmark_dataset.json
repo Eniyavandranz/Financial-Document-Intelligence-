@@ -1,0 +1,37 @@
+[
+  {
+    "id": "eval_01",
+    "question": "What was the total revenue for Q4 2025?",
+    "expected_value": "$482.5 million",
+    "expected_page": 1,
+    "metric_name": "Total Revenue"
+  },
+  {
+    "id": "eval_02",
+    "question": "What was the net income and diluted EPS in Q4 2025?",
+    "expected_value": "$74.2 million",
+    "expected_page": 1,
+    "metric_name": "Net Income"
+  },
+  {
+    "id": "eval_03",
+    "question": "What was the gross margin reported in the income statement?",
+    "expected_value": "64.8%",
+    "expected_page": 2,
+    "metric_name": "Gross Margin"
+  },
+  {
+    "id": "eval_04",
+    "question": "How much operating cash flow and free cash flow were generated?",
+    "expected_value": "$112.4 million",
+    "expected_page": 2,
+    "metric_name": "Operating Cash Flow"
+  },
+  {
+    "id": "eval_05",
+    "question": "What is the company's total debt and cash balance?",
+    "expected_value": "$215.0 million",
+    "expected_page": 3,
+    "metric_name": "Total Debt"
+  }
+]
